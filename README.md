@@ -2,7 +2,7 @@
 
 A Python tool that turns an Excel or CSV file of marketing campaigns into tables and charts, to show where the budget earns money and where it loses it.
 
-![Dashboard](dashboard.png)
+
 
 ## What it does
 
